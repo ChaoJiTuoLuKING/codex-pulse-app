@@ -10,7 +10,7 @@
 
 [只下载安装包](https://github.com/ChaoJiTuoLuKING/codex-pulse-app/releases/latest/download/Codex-Pulse-Mac.dmg) · [在线阅读安装手册](安装手册.md) · [查看版本更新](https://github.com/ChaoJiTuoLuKING/codex-pulse-app/releases/latest)
 
-> 当前版本：v1.2.5。修复无官方确认帖的“人工核实到账”重置动态仅显示空白提示的问题，完整展示核实结论、适用范围与详情入口，并适配多位发布者及最新数据格式。
+> 当前版本：v1.2.6。适配最新版 Codex CLI 安装目录（含 npm / pnpm / bun / nvm / Homebrew 及编辑器扩展路径），并增强首次未生成本地目录时的额度读取兼容性。
 
 ## 支持哪些电脑？
 
